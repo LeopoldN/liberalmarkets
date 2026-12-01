@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-11-29T20:21:57.466Z",
+  "generatedAt": "2026-12-01T01:45:36.999Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
+    {
+      "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+      "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+      "pubDate": "Mon, 30 Nov 2026 13:39:19 GMT"
+    },
     {
       "title": "The S&P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
       "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
@@ -87,11 +92,6 @@
       "title": "The bull market has a new problem. The &apos;smart money&apos; is selling",
       "link": "https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
       "pubDate": "Fri, 20 Nov 2026 14:15:29 GMT"
-    },
-    {
-      "title": "U.S.-China trade, Taiwan and tech tensions remain unresolved as Trump returns from Asia",
-      "link": "https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html",
-      "pubDate": "Fri, 20 Nov 2026 13:29:50 GMT"
     }
   ]
 }
