@@ -1,8 +1,23 @@
 {
-  "generatedAt": "2026-12-01T01:45:36.999Z",
+  "generatedAt": "2026-12-02T10:39:52.040Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
+    {
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "pubDate": "Wed, 02 Dec 2026 01:10:27 GMT"
+    },
+    {
+      "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+      "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+      "pubDate": "Tue, 01 Dec 2026 17:09:44 GMT"
+    },
+    {
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "pubDate": "Wed, 02 Dec 2026 06:18:01 GMT"
+    },
     {
       "title": "Bill Ackman sees a ‘bull run’ to end 2026",
       "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
@@ -77,21 +92,6 @@
       "title": "How China is using summits to expand its global influence",
       "link": "https://www.cnbc.com/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html",
       "pubDate": "Sat, 21 Nov 2026 06:00:02 GMT"
-    },
-    {
-      "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
-      "link": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
-      "pubDate": "Fri, 20 Nov 2026 19:59:03 GMT"
-    },
-    {
-      "title": "Warsh wants Fed officials to talk less. Instead, they’re talking more",
-      "link": "https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html",
-      "pubDate": "Fri, 20 Nov 2026 21:10:48 GMT"
-    },
-    {
-      "title": "The bull market has a new problem. The &apos;smart money&apos; is selling",
-      "link": "https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
-      "pubDate": "Fri, 20 Nov 2026 14:15:29 GMT"
     }
   ]
 }
