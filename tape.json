@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:01:34Z",
+  "generatedAt": "2026-12-03T21:04:02Z",
   "source": "data/markets",
   "items": [
     {
@@ -16,30 +16,30 @@
       "sym": "5yusy.b",
       "name": "5-year Treasury yield",
       "group": null,
-      "date": "2026-12-02",
-      "close": 4.919,
-      "prevClose": 4.89,
-      "deltaPct": 0.5930470347648154,
+      "date": "2026-12-03",
+      "close": 4.923,
+      "prevClose": 4.919,
+      "deltaPct": 0.0813173409229595,
       "ok": true
     },
     {
       "sym": "10yusy.b",
       "name": "10-year Treasury yield",
       "group": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "close": 5.076,
-      "prevClose": 5.06,
-      "deltaPct": 0.3162055335968361,
+      "prevClose": 5.076,
+      "deltaPct": 0.0,
       "ok": true
     },
     {
       "sym": "30yusy.b",
       "name": "30-year Treasury yield",
       "group": null,
-      "date": "2026-12-02",
-      "close": 5.425,
-      "prevClose": 5.41,
-      "deltaPct": 0.27726432532346745,
+      "date": "2026-12-03",
+      "close": 5.418,
+      "prevClose": 5.425,
+      "deltaPct": -0.1290322580645098,
       "ok": true
     },
     {
@@ -66,10 +66,10 @@
       "sym": "^spx",
       "name": "S&P 500",
       "group": null,
-      "date": "2026-12-02",
-      "close": 7401.26,
-      "prevClose": 7404.2,
-      "deltaPct": -0.03970719321465532,
+      "date": "2026-12-03",
+      "close": 7405.93,
+      "prevClose": 7401.26,
+      "deltaPct": 0.06309736450280656,
       "ok": true
     },
     {
@@ -86,10 +86,10 @@
       "sym": "asts.us",
       "name": "AST SpaceMobile",
       "group": null,
-      "date": "2026-12-02",
-      "close": 30.13,
-      "prevClose": 29.55,
-      "deltaPct": 1.9627749576988096,
+      "date": "2026-12-03",
+      "close": 30.39,
+      "prevClose": 30.13,
+      "deltaPct": 0.8629273149684646,
       "ok": true
     }
   ]
