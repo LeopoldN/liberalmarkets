@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-02T10:39:52.040Z",
+  "generatedAt": "2026-12-03T14:57:21.008Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
+    {
+      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+      "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+      "pubDate": "Thu, 03 Dec 2026 14:23:01 GMT"
+    },
+    {
+      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+      "pubDate": "Thu, 03 Dec 2026 12:00:01 GMT"
+    },
     {
       "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
       "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
@@ -16,7 +26,7 @@
     {
       "title": "China restricts exports of humanoid robots — and underlying tech",
       "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "pubDate": "Wed, 02 Dec 2026 06:18:01 GMT"
+      "pubDate": "Wed, 02 Dec 2026 13:11:42 GMT"
     },
     {
       "title": "Bill Ackman sees a ‘bull run’ to end 2026",
@@ -41,7 +51,7 @@
     {
       "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
       "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-      "pubDate": "Thu, 26 Nov 2026 07:30:11 GMT"
+      "pubDate": "Wed, 02 Dec 2026 13:22:27 GMT"
     },
     {
       "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
@@ -61,7 +71,7 @@
     {
       "title": "Jensen Huang&apos;s Nvidia return shows the U.S.-China AI race is about more than chips",
       "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "pubDate": "Wed, 25 Nov 2026 14:29:00 GMT"
+      "pubDate": "Wed, 02 Dec 2026 13:21:54 GMT"
     },
     {
       "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
@@ -82,16 +92,6 @@
       "title": "‘This establishes a bottom’: Jensen Huang’s return seen as likely to stop market sell-off, for now",
       "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
       "pubDate": "Mon, 23 Nov 2026 18:00:47 GMT"
-    },
-    {
-      "title": "Employees at Eric Trump-backed robot startup lose health benefits as company&apos;s cash crunch deepens",
-      "link": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
-      "pubDate": "Mon, 23 Nov 2026 23:28:19 GMT"
-    },
-    {
-      "title": "How China is using summits to expand its global influence",
-      "link": "https://www.cnbc.com/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html",
-      "pubDate": "Sat, 21 Nov 2026 06:00:02 GMT"
     }
   ]
 }
