@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-04T10:44:08Z",
+  "generatedAt": "2026-12-04T22:19:22Z",
   "source": "data/markets",
   "items": [
     {
       "sym": "2yusy.b",
       "name": "2-year Treasury yield",
       "group": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "close": 4.86,
-      "prevClose": 4.84,
-      "deltaPct": 0.4132231404958775,
+      "prevClose": 4.86,
+      "deltaPct": 0.0,
       "ok": true
     },
     {
       "sym": "5yusy.b",
       "name": "5-year Treasury yield",
       "group": null,
-      "date": "2026-12-03",
-      "close": 4.923,
-      "prevClose": 4.91,
-      "deltaPct": 0.2647657841140516,
+      "date": "2026-12-04",
+      "close": 4.859,
+      "prevClose": 4.92,
+      "deltaPct": -1.2398373983739774,
       "ok": true
     },
     {
       "sym": "10yusy.b",
       "name": "10-year Treasury yield",
       "group": null,
-      "date": "2026-12-03",
-      "close": 5.076,
-      "prevClose": 5.07,
-      "deltaPct": 0.11834319526626835,
+      "date": "2026-12-04",
+      "close": 5.022,
+      "prevClose": 5.08,
+      "deltaPct": -1.1417322834645582,
       "ok": true
     },
     {
       "sym": "30yusy.b",
       "name": "30-year Treasury yield",
       "group": null,
-      "date": "2026-12-03",
-      "close": 5.418,
+      "date": "2026-12-04",
+      "close": 5.378,
       "prevClose": 5.42,
-      "deltaPct": -0.03690036900368954,
+      "deltaPct": -0.7749077490774914,
       "ok": true
     },
     {
@@ -66,10 +66,10 @@
       "sym": "^spx",
       "name": "S&P 500",
       "group": null,
-      "date": "2026-12-03",
-      "close": 7405.98,
-      "prevClose": 7401.26,
-      "deltaPct": 0.06377292515056254,
+      "date": "2026-12-04",
+      "close": 7297.07,
+      "prevClose": 7405.98,
+      "deltaPct": -1.4705683785265378,
       "ok": true
     },
     {
@@ -86,10 +86,10 @@
       "sym": "asts.us",
       "name": "AST SpaceMobile",
       "group": null,
-      "date": "2026-12-03",
-      "close": 30.39,
-      "prevClose": 30.13,
-      "deltaPct": 0.8629273149684646,
+      "date": "2026-12-04",
+      "close": 27.94,
+      "prevClose": 30.39,
+      "deltaPct": -8.061862454754854,
       "ok": true
     }
   ]
