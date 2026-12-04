@@ -1,12 +1,37 @@
 {
-  "generatedAt": "2026-12-03T14:57:21.008Z",
+  "generatedAt": "2026-12-04T20:40:03.698Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
     {
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "pubDate": "Fri, 04 Dec 2026 18:58:12 GMT"
+    },
+    {
+      "title": "Top Chinese golf courses shut abruptly in &apos;biggest scale&apos; crackdown",
+      "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+      "pubDate": "Fri, 04 Dec 2026 05:17:33 GMT"
+    },
+    {
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "pubDate": "Fri, 04 Dec 2026 02:13:48 GMT"
+    },
+    {
+      "title": "Regulator wants to rein in prediction markets&apos; incentive programs, marketing practices",
+      "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+      "pubDate": "Thu, 03 Dec 2026 19:08:31 GMT"
+    },
+    {
+      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "pubDate": "Thu, 03 Dec 2026 20:04:53 GMT"
+    },
+    {
       "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
       "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "pubDate": "Thu, 03 Dec 2026 14:23:01 GMT"
+      "pubDate": "Thu, 03 Dec 2026 16:13:18 GMT"
     },
     {
       "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
@@ -67,31 +92,6 @@
       "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
       "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
       "pubDate": "Fri, 27 Nov 2026 13:29:43 GMT"
-    },
-    {
-      "title": "Jensen Huang&apos;s Nvidia return shows the U.S.-China AI race is about more than chips",
-      "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "pubDate": "Wed, 02 Dec 2026 13:21:54 GMT"
-    },
-    {
-      "title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
-      "link": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
-      "pubDate": "Tue, 24 Nov 2026 23:03:24 GMT"
-    },
-    {
-      "title": "Utah drops criminal charges against Kalshi founders after company suspended operations in state",
-      "link": "https://www.cnbc.com/2026/11/24/utah-drops-charges-against-kalshi-after-it-halted-operations-in-state.html",
-      "pubDate": "Tue, 24 Nov 2026 20:45:57 GMT"
-    },
-    {
-      "title": "Fed&apos;s John Williams indicates higher interest rates likely &apos;over time&apos; to address inflation",
-      "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-      "pubDate": "Tue, 24 Nov 2026 13:33:26 GMT"
-    },
-    {
-      "title": "‘This establishes a bottom’: Jensen Huang’s return seen as likely to stop market sell-off, for now",
-      "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
-      "pubDate": "Mon, 23 Nov 2026 18:00:47 GMT"
     }
   ]
 }
