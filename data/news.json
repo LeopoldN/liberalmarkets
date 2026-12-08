@@ -1,8 +1,23 @@
 {
-  "generatedAt": "2026-12-06T20:19:03.857Z",
+  "generatedAt": "2026-12-08T01:47:23.477Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
+    {
+      "title": "The Fed&apos;s looming interest rate increase is the easy part. What comes next will be harder",
+      "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "pubDate": "Mon, 07 Dec 2026 20:42:19 GMT"
+    },
+    {
+      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+      "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+      "pubDate": "Mon, 07 Dec 2026 20:14:20 GMT"
+    },
+    {
+      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+      "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT"
+    },
     {
       "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
       "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
@@ -77,21 +92,6 @@
       "title": "Semiconductor chips are the new oil. Here&apos;s why",
       "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
       "pubDate": "Thu, 26 Nov 2026 17:52:15 GMT"
-    },
-    {
-      "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-      "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-      "pubDate": "Wed, 02 Dec 2026 13:22:27 GMT"
-    },
-    {
-      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-      "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-      "pubDate": "Thu, 26 Nov 2026 05:36:01 GMT"
-    },
-    {
-      "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-      "link": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-      "pubDate": "Wed, 25 Nov 2026 17:08:03 GMT"
     }
   ]
 }
