@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:09:51Z",
+  "generatedAt": "2026-12-09T05:59:17Z",
   "source": "data/markets",
   "items": [
     {
@@ -56,10 +56,10 @@
       "sym": "cb.f",
       "name": "Brent crude",
       "group": null,
-      "date": "2026-12-07",
-      "close": 89.89,
-      "prevClose": 91.63,
-      "deltaPct": -1.898941394739706,
+      "date": "2026-12-08",
+      "close": 90.75,
+      "prevClose": 89.89,
+      "deltaPct": 0.9567248859717381,
       "ok": true
     },
     {
@@ -76,20 +76,20 @@
       "sym": "xauusd",
       "name": "Gold",
       "group": null,
-      "date": "2026-12-07",
-      "close": 3784.8,
-      "prevClose": 3783.3,
-      "deltaPct": 0.03964792641344417,
+      "date": "2026-12-08",
+      "close": 3797.1,
+      "prevClose": 3784.8,
+      "deltaPct": 0.32498414711477075,
       "ok": true
     },
     {
       "sym": "asts.us",
       "name": "AST SpaceMobile",
       "group": null,
-      "date": "2026-12-07",
-      "close": 26.89,
-      "prevClose": 27.94,
-      "deltaPct": -3.758052970651393,
+      "date": "2026-12-08",
+      "close": 27.18,
+      "prevClose": 26.89,
+      "deltaPct": 1.07846783190777,
       "ok": true
     }
   ]
