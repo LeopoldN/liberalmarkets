@@ -1,8 +1,28 @@
 {
-  "generatedAt": "2026-12-08T23:27:11.217Z",
+  "generatedAt": "2026-12-10T02:50:10.807Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
+    {
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference",
+      "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "pubDate": "Wed, 09 Dec 2026 22:10:57 GMT"
+    },
+    {
+      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "pubDate": "Wed, 09 Dec 2026 22:31:06 GMT"
+    },
+    {
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "pubDate": "Wed, 09 Dec 2026 14:35:28 GMT"
+    },
+    {
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "pubDate": "Wed, 09 Dec 2026 02:19:47 GMT"
+    },
     {
       "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
       "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
@@ -72,26 +92,6 @@
       "title": "Gen Z is more likely to bet on sports than invest, poll finds",
       "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
       "pubDate": "Tue, 01 Dec 2026 17:09:44 GMT"
-    },
-    {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "pubDate": "Wed, 02 Dec 2026 13:11:42 GMT"
-    },
-    {
-      "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-      "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-      "pubDate": "Mon, 30 Nov 2026 13:39:19 GMT"
-    },
-    {
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don&apos;t always follow",
-      "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "pubDate": "Fri, 27 Nov 2026 13:21:56 GMT"
-    },
-    {
-      "title": "Buyer beware? Nvidia&apos;s volatile swings expose risks of single-stock ETFs",
-      "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-      "pubDate": "Thu, 26 Nov 2026 16:00:01 GMT"
     }
   ]
 }
