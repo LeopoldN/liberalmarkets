@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:13:16Z",
+  "generatedAt": "2026-12-14T09:36:10Z",
   "source": "data/markets",
   "items": [
     {
@@ -57,9 +57,9 @@
       "name": "Brent crude",
       "group": null,
       "date": "2026-12-11",
-      "close": 83.04,
+      "close": 84.77,
       "prevClose": 90.18,
-      "deltaPct": -7.917498336660012,
+      "deltaPct": -5.999112885340441,
       "ok": true
     },
     {
