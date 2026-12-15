@@ -1,8 +1,28 @@
 {
-  "generatedAt": "2026-12-14T03:40:03.035Z",
+  "generatedAt": "2026-12-15T09:57:47.818Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
+    {
+      "title": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint",
+      "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "pubDate": "Tue, 15 Dec 2026 03:30:00 GMT"
+    },
+    {
+      "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+      "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+      "pubDate": "Tue, 15 Dec 2026 00:06:26 GMT"
+    },
+    {
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "pubDate": "Mon, 14 Dec 2026 14:35:08 GMT"
+    },
+    {
+      "title": "St. Louis Fed President Musalem sees &apos;a few more&apos; rate hikes to control inflation",
+      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "pubDate": "Mon, 14 Dec 2026 14:31:33 GMT"
+    },
     {
       "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
       "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
@@ -72,26 +92,6 @@
       "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
       "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
       "pubDate": "Thu, 10 Dec 2026 15:04:52 GMT"
-    },
-    {
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "pubDate": "Fri, 04 Dec 2026 22:49:18 GMT"
-    },
-    {
-      "title": "Top Chinese golf courses shut abruptly in &apos;biggest scale&apos; crackdown",
-      "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-      "pubDate": "Fri, 04 Dec 2026 05:17:33 GMT"
-    },
-    {
-      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-      "pubDate": "Fri, 04 Dec 2026 02:13:48 GMT"
-    },
-    {
-      "title": "Regulator wants to rein in prediction markets&apos; incentive programs, marketing practices",
-      "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-      "pubDate": "Thu, 03 Dec 2026 19:08:31 GMT"
     }
   ]
 }
