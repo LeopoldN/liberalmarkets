@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-15T15:32:24Z",
+  "generatedAt": "2026-12-16T07:17:09Z",
   "source": "data/markets",
   "items": [
     {
       "sym": "2yusy.b",
       "name": "2-year Treasury yield",
       "group": null,
-      "date": "2026-12-11",
-      "close": 4.74,
-      "prevClose": 4.78,
-      "deltaPct": -0.8368200836820106,
+      "date": "2026-12-14",
+      "close": 4.72,
+      "prevClose": 4.74,
+      "deltaPct": -0.42194092827004814,
       "ok": true
     },
     {
@@ -17,9 +17,9 @@
       "name": "5-year Treasury yield",
       "group": null,
       "date": "2026-12-14",
-      "close": 4.705,
+      "close": 4.7,
       "prevClose": 4.73,
-      "deltaPct": -0.5285412262156508,
+      "deltaPct": -0.634249471458781,
       "ok": true
     },
     {
@@ -27,9 +27,9 @@
       "name": "10-year Treasury yield",
       "group": null,
       "date": "2026-12-14",
-      "close": 4.859,
+      "close": 4.86,
       "prevClose": 4.88,
-      "deltaPct": -0.43032786885245367,
+      "deltaPct": -0.4098360655737654,
       "ok": true
     },
     {
@@ -37,29 +37,29 @@
       "name": "30-year Treasury yield",
       "group": null,
       "date": "2026-12-14",
-      "close": 5.242,
+      "close": 5.24,
       "prevClose": 5.26,
-      "deltaPct": -0.3422053231939115,
+      "deltaPct": -0.3802281368821214,
       "ok": true
     },
     {
       "sym": "usdeur",
       "name": "Euro in dollars",
       "group": null,
-      "date": "2026-12-14",
-      "close": 1.07849,
-      "prevClose": 1.079,
-      "deltaPct": -0.047265987025024714,
+      "date": "2026-12-15",
+      "close": 1.07432,
+      "prevClose": 1.07849,
+      "deltaPct": -0.3866517074799014,
       "ok": true
     },
     {
       "sym": "cb.f",
       "name": "Brent crude",
       "group": null,
-      "date": "2026-12-14",
-      "close": 84.78,
-      "prevClose": 84.77,
-      "deltaPct": 0.01179662616492827,
+      "date": "2026-12-15",
+      "close": 83.17,
+      "prevClose": 84.78,
+      "deltaPct": -1.8990327907525306,
       "ok": true
     },
     {
@@ -76,10 +76,10 @@
       "sym": "xauusd",
       "name": "Gold",
       "group": null,
-      "date": "2026-12-14",
-      "close": 3689.6,
-      "prevClose": 3743.7,
-      "deltaPct": -1.4450944253011744,
+      "date": "2026-12-15",
+      "close": 3738.1,
+      "prevClose": 3689.6,
+      "deltaPct": 1.3145056374674668,
       "ok": true
     },
     {
