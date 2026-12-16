@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-15T09:57:47.818Z",
+  "generatedAt": "2026-12-16T05:50:35.676Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
+    {
+      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "pubDate": "Tue, 15 Dec 2026 19:25:23 GMT"
+    },
+    {
+      "title": "New York Fed President Williams points to more rate hikes, cites AI&apos;s impact",
+      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "pubDate": "Tue, 15 Dec 2026 20:34:26 GMT"
+    },
     {
       "title": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint",
       "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
@@ -82,16 +92,6 @@
       "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
       "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
       "pubDate": "Tue, 08 Dec 2026 17:01:51 GMT"
-    },
-    {
-      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-      "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT"
-    },
-    {
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "pubDate": "Thu, 10 Dec 2026 15:04:52 GMT"
     }
   ]
 }
