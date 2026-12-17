@@ -1,17 +1,42 @@
 {
-  "generatedAt": "2026-12-16T20:58:21.963Z",
+  "generatedAt": "2026-12-17T17:51:48.475Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
     {
+      "title": "JPMorgan&apos;s bankers for the ultra rich are getting a small army of AI agents",
+      "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "pubDate": "Thu, 17 Dec 2026 14:30:01 GMT"
+    },
+    {
+      "title": "Chicago Fed&apos;s Goolsbee warns AI is posing &apos;dangerous&apos; inflation threat",
+      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "pubDate": "Thu, 17 Dec 2026 16:27:31 GMT"
+    },
+    {
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here&apos;s why",
+      "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "pubDate": "Thu, 17 Dec 2026 13:51:23 GMT"
+    },
+    {
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "pubDate": "Thu, 17 Dec 2026 05:07:40 GMT"
+    },
+    {
+      "title": "Charles Schwab&apos;s Thinkorswim trading platform experiencing outage",
+      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "pubDate": "Wed, 16 Dec 2026 22:11:21 GMT"
+    },
+    {
       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
       "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "pubDate": "Wed, 16 Dec 2026 20:13:36 GMT"
+      "pubDate": "Wed, 16 Dec 2026 23:48:39 GMT"
     },
     {
       "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
       "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "pubDate": "Wed, 16 Dec 2026 19:37:50 GMT"
+      "pubDate": "Wed, 16 Dec 2026 22:44:02 GMT"
     },
     {
       "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
@@ -67,31 +92,6 @@
       "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
       "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
       "pubDate": "Fri, 11 Dec 2026 01:35:49 GMT"
-    },
-    {
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference",
-      "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "pubDate": "Wed, 09 Dec 2026 22:10:57 GMT"
-    },
-    {
-      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-      "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "pubDate": "Wed, 09 Dec 2026 22:31:06 GMT"
-    },
-    {
-      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-      "pubDate": "Wed, 09 Dec 2026 14:35:28 GMT"
-    },
-    {
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-      "pubDate": "Wed, 09 Dec 2026 02:19:47 GMT"
-    },
-    {
-      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-      "pubDate": "Tue, 08 Dec 2026 16:48:19 GMT"
     }
   ]
 }
