@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-17T19:31:15Z",
+  "generatedAt": "2026-12-18T00:52:04Z",
   "source": "data/markets",
   "items": [
     {
       "sym": "2yusy.b",
       "name": "2-year Treasury yield",
       "group": null,
-      "date": "2026-12-15",
-      "close": 4.67,
-      "prevClose": 4.72,
-      "deltaPct": -1.0593220338983023,
+      "date": "2026-12-16",
+      "close": 4.71,
+      "prevClose": 4.67,
+      "deltaPct": 0.8565310492505418,
       "ok": true
     },
     {
       "sym": "5yusy.b",
       "name": "5-year Treasury yield",
       "group": null,
-      "date": "2026-12-16",
-      "close": 4.725,
-      "prevClose": 4.66,
-      "deltaPct": 1.3948497854077146,
+      "date": "2026-12-17",
+      "close": 4.805,
+      "prevClose": 4.73,
+      "deltaPct": 1.585623678646919,
       "ok": true
     },
     {
       "sym": "10yusy.b",
       "name": "10-year Treasury yield",
       "group": null,
-      "date": "2026-12-16",
-      "close": 4.895,
-      "prevClose": 4.84,
-      "deltaPct": 1.1363636363636243,
+      "date": "2026-12-17",
+      "close": 4.971,
+      "prevClose": 4.9,
+      "deltaPct": 1.4489795918367188,
       "ok": true
     },
     {
       "sym": "30yusy.b",
       "name": "30-year Treasury yield",
       "group": null,
-      "date": "2026-12-16",
-      "close": 5.298,
-      "prevClose": 5.24,
-      "deltaPct": 1.1068702290076393,
+      "date": "2026-12-17",
+      "close": 5.364,
+      "prevClose": 5.3,
+      "deltaPct": 1.2075471698113294,
       "ok": true
     },
     {
       "sym": "usdeur",
       "name": "Euro in dollars",
       "group": null,
-      "date": "2026-12-16",
-      "close": 1.07596,
-      "prevClose": 1.07432,
-      "deltaPct": 0.15265470250949154,
+      "date": "2026-12-17",
+      "close": 1.06717,
+      "prevClose": 1.07596,
+      "deltaPct": -0.8169448678389646,
       "ok": true
     },
     {
@@ -66,10 +66,10 @@
       "sym": "^spx",
       "name": "S&P 500",
       "group": null,
-      "date": "2026-12-16",
-      "close": 6974.08,
-      "prevClose": 6893.46,
-      "deltaPct": 1.1695142932576674,
+      "date": "2026-12-17",
+      "close": 7196.6,
+      "prevClose": 6974.08,
+      "deltaPct": 3.1906717445168375,
       "ok": true
     },
     {
@@ -86,10 +86,10 @@
       "sym": "asts.us",
       "name": "AST SpaceMobile",
       "group": null,
-      "date": "2026-12-16",
-      "close": 23.02,
-      "prevClose": 22.98,
-      "deltaPct": 0.17406440382941035,
+      "date": "2026-12-17",
+      "close": 25.96,
+      "prevClose": 23.02,
+      "deltaPct": 12.771503040834054,
       "ok": true
     }
   ]
