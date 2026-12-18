@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:52:04Z",
+  "generatedAt": "2026-12-18T19:28:53Z",
   "source": "data/markets",
   "items": [
     {
@@ -56,10 +56,10 @@
       "sym": "cb.f",
       "name": "Brent crude",
       "group": null,
-      "date": "2026-12-16",
-      "close": 86.18,
-      "prevClose": 83.33,
-      "deltaPct": 3.420136805472218,
+      "date": "2026-12-17",
+      "close": 89.66,
+      "prevClose": 86.18,
+      "deltaPct": 4.038059874680888,
       "ok": true
     },
     {
@@ -76,10 +76,10 @@
       "sym": "xauusd",
       "name": "Gold",
       "group": null,
-      "date": "2026-12-16",
-      "close": 3638.8,
-      "prevClose": 3738.1,
-      "deltaPct": -2.656429737032173,
+      "date": "2026-12-17",
+      "close": 3734.6,
+      "prevClose": 3638.8,
+      "deltaPct": 2.6327360668352062,
       "ok": true
     },
     {
