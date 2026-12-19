@@ -1,12 +1,17 @@
 {
-  "generatedAt": "2026-12-18T17:37:25.900Z",
+  "generatedAt": "2026-12-19T16:53:42.791Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
     {
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "pubDate": "Sat, 19 Dec 2026 04:28:46 GMT"
+    },
+    {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
       "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "pubDate": "Fri, 18 Dec 2026 17:09:50 GMT"
+      "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT"
     },
     {
       "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -16,7 +21,7 @@
     {
       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "pubDate": "Fri, 18 Dec 2026 14:48:16 GMT"
+      "pubDate": "Fri, 18 Dec 2026 19:54:20 GMT"
     },
     {
       "title": "JPMorgan&apos;s bankers for the ultra rich are getting a small army of AI agents",
@@ -87,11 +92,6 @@
       "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
       "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
       "pubDate": "Sat, 12 Dec 2026 18:00:01 GMT"
-    },
-    {
-      "title": "&apos;Not a glass-half-empty market&apos;: Pimco sees fixed income ETFs as key tool for fighting volatility",
-      "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-      "pubDate": "Sat, 12 Dec 2026 16:00:01 GMT"
     }
   ]
 }
