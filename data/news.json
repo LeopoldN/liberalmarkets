@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-20T17:08:13.509Z",
+  "generatedAt": "2026-12-21T20:59:20.864Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
+    {
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "pubDate": "Mon, 21 Dec 2026 20:02:08 GMT"
+    },
+    {
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "pubDate": "Mon, 21 Dec 2026 16:36:03 GMT"
+    },
     {
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
@@ -82,16 +92,6 @@
       "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
       "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
       "pubDate": "Mon, 14 Dec 2026 14:35:08 GMT"
-    },
-    {
-      "title": "St. Louis Fed President Musalem sees &apos;a few more&apos; rate hikes to control inflation",
-      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "pubDate": "Mon, 14 Dec 2026 14:31:33 GMT"
-    },
-    {
-      "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-      "pubDate": "Sat, 12 Dec 2026 18:00:01 GMT"
     }
   ]
 }
