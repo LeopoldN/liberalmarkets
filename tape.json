@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:23:01Z",
+  "generatedAt": "2026-12-22T02:47:26Z",
   "source": "data/markets",
   "items": [
     {
@@ -46,10 +46,10 @@
       "sym": "usdeur",
       "name": "Euro in dollars",
       "group": null,
-      "date": "2026-12-18",
-      "close": 1.0693,
-      "prevClose": 1.0713,
-      "deltaPct": -0.18668906935499496,
+      "date": "2026-12-21",
+      "close": 1.06806,
+      "prevClose": 1.0693,
+      "deltaPct": -0.11596371457962551,
       "ok": true
     },
     {
