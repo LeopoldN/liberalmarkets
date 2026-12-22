@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:47:26Z",
+  "generatedAt": "2026-12-22T20:41:14Z",
   "source": "data/markets",
   "items": [
     {
@@ -16,30 +16,30 @@
       "sym": "5yusy.b",
       "name": "5-year Treasury yield",
       "group": null,
-      "date": "2026-12-21",
-      "close": 4.854,
-      "prevClose": 4.82,
-      "deltaPct": 0.7053941908713668,
+      "date": "2026-12-22",
+      "close": 4.853,
+      "prevClose": 4.854,
+      "deltaPct": -0.020601565719002846,
       "ok": true
     },
     {
       "sym": "10yusy.b",
       "name": "10-year Treasury yield",
       "group": null,
-      "date": "2026-12-21",
-      "close": 5.01,
-      "prevClose": 4.98,
-      "deltaPct": 0.6024096385542022,
+      "date": "2026-12-22",
+      "close": 5.011,
+      "prevClose": 5.01,
+      "deltaPct": 0.01996007984033099,
       "ok": true
     },
     {
       "sym": "30yusy.b",
       "name": "30-year Treasury yield",
       "group": null,
-      "date": "2026-12-21",
-      "close": 5.399,
-      "prevClose": 5.37,
-      "deltaPct": 0.5400372439478662,
+      "date": "2026-12-22",
+      "close": 5.41,
+      "prevClose": 5.399,
+      "deltaPct": 0.20374143359882524,
       "ok": true
     },
     {
@@ -56,10 +56,10 @@
       "sym": "cb.f",
       "name": "Brent crude",
       "group": null,
-      "date": "2026-12-18",
-      "close": 90.02,
-      "prevClose": 89.66,
-      "deltaPct": 0.40151684140083965,
+      "date": "2026-12-21",
+      "close": 90.61,
+      "prevClose": 90.02,
+      "deltaPct": 0.6554099089091325,
       "ok": true
     },
     {
@@ -76,10 +76,10 @@
       "sym": "xauusd",
       "name": "Gold",
       "group": null,
-      "date": "2026-12-18",
-      "close": 3677.9,
-      "prevClose": 3734.6,
-      "deltaPct": -1.5182348845927174,
+      "date": "2026-12-21",
+      "close": 3635.9,
+      "prevClose": 3677.9,
+      "deltaPct": -1.1419560075042856,
       "ok": true
     },
     {
