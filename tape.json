@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:31:45Z",
+  "generatedAt": "2026-12-23T20:27:14Z",
   "source": "data/markets",
   "items": [
     {
@@ -16,30 +16,30 @@
       "sym": "5yusy.b",
       "name": "5-year Treasury yield",
       "group": null,
-      "date": "2026-12-22",
-      "close": 4.853,
+      "date": "2026-12-23",
+      "close": 4.869,
       "prevClose": 4.86,
-      "deltaPct": -0.1440329218107106,
+      "deltaPct": 0.18518518518517713,
       "ok": true
     },
     {
       "sym": "10yusy.b",
       "name": "10-year Treasury yield",
       "group": null,
-      "date": "2026-12-22",
-      "close": 5.011,
+      "date": "2026-12-23",
+      "close": 5.028,
       "prevClose": 5.02,
-      "deltaPct": -0.17928286852588737,
+      "deltaPct": 0.1593625498008011,
       "ok": true
     },
     {
       "sym": "30yusy.b",
       "name": "30-year Treasury yield",
       "group": null,
-      "date": "2026-12-22",
-      "close": 5.41,
+      "date": "2026-12-23",
+      "close": 5.426,
       "prevClose": 5.41,
-      "deltaPct": 0.0,
+      "deltaPct": 0.29574861367838157,
       "ok": true
     },
     {
@@ -56,30 +56,30 @@
       "sym": "cb.f",
       "name": "Brent crude",
       "group": null,
-      "date": "2026-12-21",
-      "close": 90.61,
-      "prevClose": 90.02,
-      "deltaPct": 0.6554099089091325,
+      "date": "2026-12-22",
+      "close": 93.05,
+      "prevClose": 92.01,
+      "deltaPct": 1.1303119226171,
       "ok": true
     },
     {
       "sym": "^spx",
       "name": "S&P 500",
       "group": null,
-      "date": "2026-12-22",
-      "close": 7318.07,
-      "prevClose": 7349.16,
-      "deltaPct": -0.42304154488403967,
+      "date": "2026-12-21",
+      "close": 7349.16,
+      "prevClose": 7301.33,
+      "deltaPct": 0.6550861281437781,
       "ok": true
     },
     {
       "sym": "xauusd",
       "name": "Gold",
       "group": null,
-      "date": "2026-12-21",
-      "close": 3635.9,
-      "prevClose": 3677.9,
-      "deltaPct": -1.1419560075042856,
+      "date": "2026-12-22",
+      "close": 3607.3,
+      "prevClose": 3635.9,
+      "deltaPct": -0.786600291537165,
       "ok": true
     },
     {
