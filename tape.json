@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:28:17Z",
+  "generatedAt": "2026-12-25T01:30:40Z",
   "source": "data/markets",
   "items": [
     {
@@ -46,10 +46,10 @@
       "sym": "usdeur",
       "name": "Euro in dollars",
       "group": null,
-      "date": "2026-12-23",
-      "close": 1.0703,
-      "prevClose": 1.07066,
-      "deltaPct": -0.0336241197018583,
+      "date": "2026-12-24",
+      "close": 1.06746,
+      "prevClose": 1.0703,
+      "deltaPct": -0.2653461646267341,
       "ok": true
     },
     {
@@ -86,10 +86,10 @@
       "sym": "asts.us",
       "name": "AST SpaceMobile",
       "group": null,
-      "date": "2026-12-24",
-      "close": 27.83,
-      "prevClose": 28.56,
-      "deltaPct": -2.5560224089635875,
+      "date": "2026-12-23",
+      "close": 28.56,
+      "prevClose": 30.12,
+      "deltaPct": -5.1792828685259025,
       "ok": true
     }
   ]
