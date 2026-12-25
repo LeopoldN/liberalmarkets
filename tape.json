@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:30:40Z",
+  "generatedAt": "2026-12-25T20:24:29Z",
   "source": "data/markets",
   "items": [
     {
@@ -57,9 +57,9 @@
       "name": "Brent crude",
       "group": null,
       "date": "2026-12-24",
-      "close": 88.22,
+      "close": 90.8,
       "prevClose": 90.65,
-      "deltaPct": -2.6806398234969775,
+      "deltaPct": 0.1654715940430096,
       "ok": true
     },
     {
@@ -86,10 +86,10 @@
       "sym": "asts.us",
       "name": "AST SpaceMobile",
       "group": null,
-      "date": "2026-12-23",
-      "close": 28.56,
-      "prevClose": 30.12,
-      "deltaPct": -5.1792828685259025,
+      "date": "2026-12-24",
+      "close": 27.83,
+      "prevClose": 28.56,
+      "deltaPct": -2.5560224089635875,
       "ok": true
     }
   ]
