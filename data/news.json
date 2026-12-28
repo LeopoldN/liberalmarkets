@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-27T17:57:37.008Z",
+  "generatedAt": "2026-12-28T22:16:54.603Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
+    {
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "pubDate": "Mon, 28 Dec 2026 17:31:11 GMT"
+    },
+    {
+      "title": "The Federal Reserve is the &apos;most dangerous enemy&apos; of the U.S., Trump says, calling for lower rates",
+      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "pubDate": "Mon, 28 Dec 2026 14:33:25 GMT"
+    },
     {
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
@@ -82,16 +92,6 @@
       "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
       "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
       "pubDate": "Tue, 15 Dec 2026 19:25:23 GMT"
-    },
-    {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI&apos;s impact",
-      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "pubDate": "Tue, 15 Dec 2026 20:34:26 GMT"
-    },
-    {
-      "title": "China&apos;s economy shows continued weakness in November as key economic indicators disappoint",
-      "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "pubDate": "Tue, 15 Dec 2026 03:30:00 GMT"
     }
   ]
 }
