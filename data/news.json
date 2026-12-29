@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-28T22:16:54.603Z",
+  "generatedAt": "2026-12-29T19:50:45.080Z",
   "source": "CNBC Finance RSS",
   "feed": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
   "items": [
+    {
+      "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+      "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+      "pubDate": "Tue, 29 Dec 2026 14:51:07 GMT"
+    },
     {
       "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
       "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
@@ -87,11 +92,6 @@
       "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
       "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
       "pubDate": "Wed, 16 Dec 2026 22:44:02 GMT"
-    },
-    {
-      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-      "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-      "pubDate": "Tue, 15 Dec 2026 19:25:23 GMT"
     }
   ]
 }
