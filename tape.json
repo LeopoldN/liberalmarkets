@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-31T21:12:03Z",
+  "generatedAt": "2027-01-01T01:58:56Z",
   "source": "data/markets",
   "items": [
     {
       "sym": "2yusy.b",
       "name": "2-year Treasury yield",
       "group": null,
-      "date": "2026-12-29",
-      "close": 4.85,
+      "date": "2026-12-30",
+      "close": 4.83,
       "prevClose": 4.85,
-      "deltaPct": 0.0,
+      "deltaPct": -0.412371134020606,
       "ok": true
     },
     {
@@ -28,8 +28,8 @@
       "group": null,
       "date": "2026-12-31",
       "close": 5.2,
-      "prevClose": 5.056,
-      "deltaPct": 2.848101265822778,
+      "prevClose": 5.06,
+      "deltaPct": 2.7667984189723382,
       "ok": true
     },
     {
@@ -38,18 +38,18 @@
       "group": null,
       "date": "2026-12-31",
       "close": 5.581,
-      "prevClose": 5.471,
-      "deltaPct": 2.010601352586372,
+      "prevClose": 5.47,
+      "deltaPct": 2.029250457038412,
       "ok": true
     },
     {
       "sym": "usdeur",
       "name": "Euro in dollars",
       "group": null,
-      "date": "2026-12-30",
-      "close": 1.06293,
-      "prevClose": 1.06758,
-      "deltaPct": -0.4355645478559045,
+      "date": "2026-12-31",
+      "close": 1.05971,
+      "prevClose": 1.06293,
+      "deltaPct": -0.3029362234578059,
       "ok": true
     },
     {
@@ -86,10 +86,10 @@
       "sym": "asts.us",
       "name": "AST SpaceMobile",
       "group": null,
-      "date": "2026-12-31",
-      "close": 24.83,
-      "prevClose": 25.19,
-      "deltaPct": -1.4291385470424856,
+      "date": "2026-12-30",
+      "close": 25.19,
+      "prevClose": 26.47,
+      "deltaPct": -4.835663014733649,
       "ok": true
     }
   ]
